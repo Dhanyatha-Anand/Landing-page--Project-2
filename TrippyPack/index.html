@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Lovers</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Adventure Awaits – Pack Your Passion</h1>
+        <p>Gear up with backpacks, cameras & more</p>
+        <div class="hero-buttons">
+            <a href="#gear" class="btn btn-primary">Explore Gear</a>
+            <a href="#journey" class="btn btn-secondary">Start Your Journey</a>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Gear -->
+<section id="gear" class="featured-gear">
+    <h2>Featured Gear</h2>
+    <div class="gear-cards">
+        <div class="card">
+            <img src="images/backpack.jpg" alt="TrekPro 45L Backpack">
+            <h3>TrekPro 45L Backpack</h3>
+            <a href="#" class="btn btn-primary">View More</a>
+        </div>
+        <div class="card">
+            <img src="images/camera.jpg" alt="SnapCam 3000">
+            <h3>SnapCam 3000</h3>
+            <a href="#" class="btn btn-primary">View More</a>
+        </div>
+        <div class="card">
+            <img src="images/travel-kit.jpg" alt="Travel Essentials Kit">
+            <h3>Travel Essentials Kit</h3>
+            <a href="#" class="btn btn-primary">View More</a>
+        </div>
+    </div>
+</section>
+
+<!-- Travel Stories -->
+<section class="travel-stories">
+    <h2>Travel Stories</h2>
+
+    <div class="slider">
+        <div class="slides">
+
+            <div class="slide">
+                <img src="images/alps.jpg" alt="Alps">
+                <div class="caption">
+                    <h3>Lost in the Alps</h3>
+                    <p>Sarah’s unforgettable mountain journey.</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="images/bali.jpg" alt="Bali">
+                <div class="caption">
+                    <h3>Sunset in Bali</h3>
+                    <p>A tropical escape full of colors.</p>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="images/jungle.jpg" alt="Jungle">
+                <div class="caption">
+                    <h3>Into the Jungle</h3>
+                    <p>Adventure through the wild forests.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Travel Tips -->
+<section class="travel-tips">
+    <h2>Travel Tips & Guides</h2>
+    <div class="tips-cards">
+        <div class="tip-card">
+            <img src="images/backpack-tip.jpg" alt="Top 10 Backpacks">
+            <h3>Top 10 Backpacks</h3>
+        </div>
+        <div class="tip-card">
+            <img src="images/camera-tip.jpg" alt="Best Cameras">
+            <h3>Best Cameras for Travel</h3>
+        </div>
+        <div class="tip-card">
+            <img src="images/travel-hacks.jpg" alt="Travel Hacks">
+            <h3>Essential Travel Hacks</h3>
+        </div>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter">
+    <h2>Join the Tribe of Travelers</h2>
+    <p>Get travel tips, guides & gear recommendations right to your inbox.</p>
+    <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+    </form>
+</section>
+
+<script>
+let index = 0;
+const slides = document.querySelector(".slides");
+const totalSlides = document.querySelectorAll(".slide").length;
+
+function autoSlide() {
+    index++;
+    if (index >= totalSlides) {
+        index = 0;  // goes back to first slide
+    }
+    slides.style.transform = `translateX(-${index * 100}%)`;
+}
+
+// Change slide every 5 seconds
+setInterval(autoSlide, 5000);
+</script>
+
+</body>
+</html>

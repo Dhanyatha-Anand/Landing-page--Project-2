@@ -1,0 +1,276 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    position: relative;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("images/hero.jpg") center center / cover no-repeat;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+/* ===== BUTTONS ===== */
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: #ff6b00;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #e65c00;
+    transform: scale(1.05);
+}
+
+.btn-secondary {
+    background: #1b4332;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #163c29;
+    transform: scale(1.05);
+}
+
+/* ===== FEATURED GEAR ===== */
+
+.featured-gear {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fdf7f0;
+}
+
+.featured-gear h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.gear-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 260px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* ===== TRAVEL STORIES SLIDER ===== */
+
+.travel-stories {
+    padding: 80px 0;
+    text-align: center;
+    background: #f4f4f4;
+}
+
+.travel-stories h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.slider {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    transition: transform 1s ease-in-out;
+}
+
+.slide {
+    min-width: 100%;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    text-align: left;
+}
+
+.caption h3 {
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+}
+
+/* ===== TRAVEL TIPS ===== */
+
+.travel-tips {
+    padding: 80px 20px;
+    text-align: center;
+    background: #fff;
+}
+
+.travel-tips h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.tips-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.tip-card {
+    background: #fdf7f0;
+    padding: 25px;
+    width: 240px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.tip-card:hover {
+    transform: translateY(-10px);
+}
+
+.tip-card img {
+    width: 100%;
+    height: 120px;   /* reduce image size here */
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+
+/* ===== NEWSLETTER ===== */
+
+.newsletter {
+    padding: 80px 20px;
+    text-align: center;
+    background: #1b4332;
+    color: white;
+}
+
+.newsletter input {
+    padding: 12px;
+    width: 250px;
+    border-radius: 30px;
+    border: none;
+    margin-right: 10px;
+}
+
+.newsletter button {
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: none;
+    background: #ff6b00;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background: #e65c00;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background: #000;
+    text-align: center;
+    padding: 30px;
+    color: #aaa;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .slider {
+        width: 95%;
+    }
+
+    .slide img {
+        height: 300px;
+    }
+
+}
